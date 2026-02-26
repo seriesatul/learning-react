@@ -1,0 +1,27 @@
+What I Studied on Day 1 :
+
+React is free and open source Javascript library specifically designed for building UIs.
+
+Developed by Facebook 2011
+Use Components Model
+Build Modular Apps
+Learn Once, Write Anywhere
+
+React is most popular, powerful frontend library developed and sponsered by Facebook.
+
+-------COMPONENT------
+
+A component is a piece of UI that has it's own logic and appearance. A component can be small as a button or large as entire page.
+Components are independent & reusable bits of code. They serve the same Purpose as JS Functions, but work in isolation and return HTML.
+
+function App(){
+return <></>
+}
+export default App;
+
+const App = () =>{
+return <></>
+}
+export default App;
+
+By this components can be written.
